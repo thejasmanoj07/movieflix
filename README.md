@@ -1,2 +1,2 @@
 # movieflix
-A prank movie building website which will redirect to youtube when we try to click any movie poster
+A prank movie website which will redirect to youtube when we try to click any movie poster
