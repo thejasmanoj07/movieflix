@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieFlix</title>
+    <link rel="stylesheet" href="movies.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h1 class="logo" onclick="rickroll()">MOVIEFLIX</h1>
+
+            <ul>
+                <li onclick="rickroll()">Home</li>
+                <li onclick="rickroll()">Movies</li>
+                <li onclick="rickroll()">Series</li>
+                <li onclick="rickroll()">My List</li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Featured Movie -->
+    <section class="banner">
+        <div class="banner-content">
+            <h2>INTERSTELLAR</h2>
+
+            <p>
+                A journey beyond the stars to save humanity.
+                Explore space, time and the unknown.
+            </p>
+
+            <button onclick="rickroll()">▶ Play</button>
+            <button class="info" onclick="rickroll()">More Info</button>
+        </div>
+    </section>
+
+    <!-- Popular Movies -->
+    <section class="movies">
+        <h2>Popular Movies</h2>
+
+        <div class="movie-container">
+
+            <div class="movie-card" onclick="rickroll()">
+                <img src="https://image.tmdb.org/t/p/w500/ptpr0kGAckfQkJeJIt8st5dglvd.jpg" alt="Oppenheimer">
+                <h3>Oppenheimer</h3>
+            </div>
+
+            <div class="movie-card" onclick="rickroll()">
+                <img src="https://image.tmdb.org/t/p/w500/1pdfLvkbY9ohJlCjQH2CZjjYVvJ.jpg" alt="Dune">
+                <h3>Dune</h3>
+            </div>
+
+            <div class="movie-card" onclick="rickroll()">
+                <img src="https://image.tmdb.org/t/p/w500/1hRoyzDtpgMU7Dz4JF22RANzQO7.jpg" alt="The Batman">
+                <h3>The Batman</h3>
+            </div>
+
+            <div class="movie-card" onclick="rickroll()">
+                <img src="https://image.tmdb.org/t/p/w500/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg" alt="Parasite">
+                <h3>Parasite</h3>
+            </div>
+
+            <div class="movie-card" onclick="rickroll()">
+                <img src="https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg" alt="The Dark Knight">
+                <h3>The Dark Knight</h3>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Top Picks -->
+    <section class="movies">
+        <h2>Top Picks For You</h2>
+
+        <div class="movie-container">
+
+            <div class="movie-card" onclick="rickroll()">
+                <img src="https://image.tmdb.org/t/p/w500/3bhkrj58Vtu7enYsRolD1fZdja1.jpg" alt="The Godfather">
+                <h3>The Godfather</h3>
+            </div>
+
+            <div class="movie-card" onclick="rickroll()">
+                <img src="https://image.tmdb.org/t/p/w500/9gk7adHYeDvHkCSEqAvQNLV5Uge.jpg" alt="Inception">
+                <h3>Inception</h3>
+            </div>
+
+            <div class="movie-card" onclick="rickroll()">
+                <img src="https://image.tmdb.org/t/p/w500/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg" alt="Avengers">
+                <h3>Avengers</h3>
+            </div>
+
+            <div class="movie-card" onclick="rickroll()">
+                <img src="https://image.tmdb.org/t/p/w500/udDclJoHjfjb8Ekgsd4FDteOkCU.jpg" alt="Joker">
+                <h3>Joker</h3>
+            </div>
+
+            <div class="movie-card" onclick="rickroll()">
+                <img src="https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg" alt="Spider-Man">
+                <h3>Spider-Man</h3>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 MovieFlix. All rights reserved.</p>
+    </footer>
+
+    <!-- Rickroll Function -->
+    <script>
+        function rickroll() {
+            window.location.href =
+            "https://www.youtube.com/watch?v=dQw4w9WgXcQ";
+        }
+    </script>
+
+</body>
+</html>
